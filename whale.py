@@ -10,7 +10,7 @@ console = Console()
 import os
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
@@ -95,3 +95,4 @@ console.print(Panel.fit("V3.3 PRO ONLINE\nNo Duplicates | TG Alerts Active", sty
 while True:
     check_whales()
     time.sleep(60)
+
