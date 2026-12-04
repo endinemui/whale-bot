@@ -1,0 +1,466 @@
+2026-03-27 19:32:43 | 🐋 WHALE ALERT: 58.49 BTC -> Unknown Wallet | Hash: e01b51eeb043457a23ca6b4e696267336907ce657a377ced74dbe4de9c4512d0
+2026-03-27 19:41:58 | 🐋 WHALE ALERT: 86.49 BTC -> Unknown Wallet | Hash: 715ab7ddf1714f0c8de730273029183469b5f0474fdb9de800987771a698a5d9
+2026-03-27 19:41:58 | 🐋 WHALE ALERT: 77.65 BTC -> Unknown Wallet | Hash: 6a0f313c1b3d8699dacecd90ccfcff87dc427fe03f0bbd5d9e5e7a067260cd04
+2026-03-27 19:41:58 | 🐋 WHALE ALERT: 792.88 BTC -> Unknown Wallet | Hash: a50fee860572ccc3ca5c44e0fda8d0b428ceb113b409373199b2731cebb7ffd1
+2026-03-27 19:42:59 | 🐋 WHALE ALERT: 84.59 BTC -> Unknown Wallet | Hash: 6720bf8c8b2542be30c8ff71afebcb6d421ff09a7552a80738b2567a9222fa99
+2026-03-27 19:42:59 | 🐋 WHALE ALERT: 154.24 BTC -> Unknown Wallet | Hash: 38590de26a8c2f1e59b3a081719cbdb8fd626ba16d8c529760a8cce4f9d5cbfb
+2026-03-27 19:44:03 | 🐋 WHALE ALERT: 305.96 BTC -> Unknown Wallet | Hash: 4fa0d406764c6c4718b777e8b8014ba0ed242c36954277dd3f37e90739547252
+2026-03-27 19:45:04 | 🐋 WHALE ALERT: 60.43 BTC -> Unknown Wallet | Hash: c0216d1b4d31c64e1a36cb7e1d78d04598d17a4c9368057f0148f38b2d78875e
+2026-03-27 19:45:04 | 🐋 WHALE ALERT: 86.23 BTC -> Unknown Wallet | Hash: 87710c4712be43575217b638e69e3a26d04c5523291cbf879fbe1d6469b0d301
+2026-03-27 19:46:11 | 🐋 WHALE ALERT: 105.95 BTC -> Unknown Wallet | Hash: 307d6f1e5306715ffc4fafd1243350ba652248f93d2b661ed112993f11e783de
+2026-03-27 19:48:13 | 🐋 WHALE ALERT: 90.09 BTC -> Unknown Wallet | Hash: e6094e32da339add0babe2388f3243aa8b14169f3baff44814a133fefa955e14
+2026-03-27 19:51:17 | 🐋 WHALE ALERT: 384.96 BTC -> Unknown Wallet | Hash: 7bd300a86335506e50fe602840297648c6c7c4e18b98714305dca1a114ac749c
+2026-03-27 19:52:19 | 🐋 WHALE ALERT: 100.00 BTC -> Unknown Wallet | Hash: 8a64bc45739e9100a7c54651c9f872960229d5f85cd8d52fa8e16e3fa0181124
+2026-03-27 19:52:19 | 🐋 WHALE ALERT: 216.55 BTC -> Unknown Wallet | Hash: 7d225953057330e931015ffd4b0ad334087bbbb0f8e6e586889375375b955c31
+2026-03-27 19:52:19 | 🐋 WHALE ALERT: 100.00 BTC -> Unknown Wallet | Hash: f5ce0ec0f30e7e1babfc96870ecbb7e2cee0a622a99d79644bbcbc5a27ba12dc
+2026-03-27 19:53:20 | 🐋 WHALE ALERT: 55.21 BTC -> Unknown Wallet | Hash: ac3319f3241b8cf2ad3115a7cbb1c1c6adf49dd1eba10cbd83b1bb24ec7071a5
+2026-03-27 19:53:20 | 🐋 WHALE ALERT: 125.36 BTC -> Unknown Wallet | Hash: 063b8c4bf991d3cf0ba16897fc71d2dc784ca1f3fb00accd9e15b08300e963d0
+2026-03-27 19:54:21 | 🐋 WHALE ALERT: 59.88 BTC -> Unknown Wallet | Hash: 49c8e230a2442a1cbb45d602b9ba75ebe9d069849862207bf3ea74216d39fd21
+2026-03-27 19:56:24 | 🐋 WHALE ALERT: 84.58 BTC -> Unknown Wallet | Hash: 6d7c3938ff407c0d9c80494e945aa8d7252476d282b7130dc773755a33f618bd
+2026-03-27 19:59:28 | 🐋 WHALE ALERT: 84.58 BTC -> Unknown Wallet | Hash: 7c0b676cd6bd0b2b4cd8e73eef5107f9ad45c6e0daa29424290b9a2bd7383e69
+2026-03-27 20:00:30 | 🐋 WHALE ALERT: 62.58 BTC -> Unknown Wallet | Hash: 6c78cb9e8f96d993db30d84cd8e174196e2a9536f8ff92df59dea9b264189874
+2026-03-27 20:03:33 | 🐋 WHALE ALERT: 152.00 BTC -> Unknown Wallet | Hash: 0f75b34acbf14de50a17331eb7f77e66627adf1c7931b3c7390e5eff400491f5
+2026-03-27 20:03:33 | 🐋 WHALE ALERT: 50.96 BTC -> Unknown Wallet | Hash: 853e8fbac5cbb71ad1d586ce4f59d5b638f0f95e790b3eeeb2f5336164167593
+2026-03-27 20:03:33 | 🐋 WHALE ALERT: 84.49 BTC -> Unknown Wallet | Hash: b5a44dc6f2579b41b7d76c856c187e39671d6886985553836fe382e1f0fabe76
+2026-03-27 20:04:37 | 🐋 WHALE ALERT: 70.00 BTC -> Unknown Wallet | Hash: 01b0a68005bf2af4de0a021adf61064e6348ab0c8c09407d9d285f04b55990dd
+2026-03-27 20:09:19 | Whale Alert: 250.00 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: f42313feb3a5b899e44a03b9f0cad40c9da79d0c144dc743d7a74f7e9a95af5d
+2026-03-27 20:09:19 | Whale Alert: 165.22 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: e9274a253421d8209fd1494c20f7ae732a9fe4d1530f426d913504a63408ba75
+2026-03-27 20:09:19 | Whale Alert: 154.16 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: b37edd33614882ec64c132e9e66c95cf2602848df293dbc7cd085a358c11516d
+2026-03-27 20:10:20 | Whale Alert: 154.16 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: 67757fe1e933823e7e7614f61e4ba97aea03a0b0b90e1933c6cca4566abd8134
+2026-03-27 20:10:20 | Whale Alert: 2498.83 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: d4b6186aa2b0ee5f996857d2e38e1a5f111d30be9dbf7535edaf68c4d4fa55df
+2026-03-27 20:11:22 | Whale Alert: 259.47 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: d6134b7c7b728d31a171213740b1286d4d99638b703dc11e23d7a543750db672
+2026-03-27 20:12:23 | Whale Alert: 216.37 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: b7684939ae1c6fec778cc7d31b6406e9cafd2668fcd3010d307bd7d91d2f71d3
+2026-03-27 20:15:26 | Whale Alert: 165.21 BTC -> Unknown Wallet | Pressure: NEUTRAL | Hash: 325363838e0e0341a414da0608b65096c59277bdbfcdcdb6236e8c2915c48889
+2026-03-27 20:19:38 | 🐋 WHALE DETECTED! | Сумма: 105.36 BTC | Куда: Unknown Wallet | Давление: NEUTRAL
+2026-03-27 20:19:41 | 🐋 WHALE DETECTED! | Сумма: 258.69 BTC | Куда: Unknown Wallet | Давление: NEUTRAL
+2026-03-27 20:20:43 | 🐋 WHALE DETECTED! | Сумма: 110.00 BTC | Куда: Unknown Wallet | Давление: NEUTRAL
+2026-03-27 20:20:43 | 🐋 WHALE DETECTED! | Сумма: 154.15 BTC | Куда: Unknown Wallet | Давление: NEUTRAL
+2026-03-27 20:27:09 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Сумма: 🌟 81.53 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 🛑 ЭТО ОЧЕНЬ МНОГО ДЕНЕГ!
+2026-03-27 20:27:09 | 🐋 WHALE DETECTED! | Сумма: 44.13 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:10 | 🐋 WHALE DETECTED! | Сумма: 3.49 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:11 | 🐋 WHALE DETECTED! | Сумма: 2.07 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:11 | 🐋 WHALE DETECTED! | Сумма: 20.35 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:12 | 🐋 WHALE DETECTED! | Сумма: 1.31 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:13 | 🐋 WHALE DETECTED! | Сумма: 2.68 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:13 | 🐋 WHALE DETECTED! | Сумма: 49.48 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:14 | 🐋 WHALE DETECTED! | Сумма: 1.57 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:27:15 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Сумма: 🌟 244.93 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 🛑 ЭТО ОЧЕНЬ МНОГО ДЕНЕГ!
+2026-03-27 20:29:20 | 🐋 WHALE DETECTED! | Сумма: 5.56 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:21 | 🐋 WHALE DETECTED! | Сумма: 1.12 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:21 | 🐋 WHALE DETECTED! | Сумма: 12.90 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:22 | 🐋 WHALE DETECTED! | Сумма: 4.08 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:22 | 🐋 WHALE DETECTED! | Сумма: 7.91 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:23 | 🐋 WHALE DETECTED! | Сумма: 11.35 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:23 | 🐋 WHALE DETECTED! | Сумма: 1.05 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:24 | 🐋 WHALE DETECTED! | Сумма: 2.75 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:25 | 🐋 WHALE DETECTED! | Сумма: 3.22 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:25 | 🐋 WHALE DETECTED! | Сумма: 8.68 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:26 | 🐋 WHALE DETECTED! | Сумма: 3.59 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:27 | 🐋 WHALE DETECTED! | Сумма: 2.68 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:28 | 🐋 WHALE DETECTED! | Сумма: 17.98 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:28 | 🐋 WHALE DETECTED! | Сумма: 1.16 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:29:29 | 🐋 WHALE DETECTED! | Сумма: 11.00 BTC | Куда: Unknown Wallet | Давление: NEUTRAL | 
+2026-03-27 20:30:35 | 🐋 WHALE DETECTED! | Amount: 400.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:32:38 | 🐋 WHALE DETECTED! | Amount: 124.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:33:27 | 🐋 WHALE DETECTED! | Amount: 124.12 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:33:35 | 🐋 WHALE DETECTED! | Amount: 124.12 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:33:41 | 🐋 WHALE DETECTED! | Amount: 124.12 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:33:48 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:33:55 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:03 | 🐋 WHALE DETECTED! | Amount: 144.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:05 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:11 | 🐋 WHALE DETECTED! | Amount: 130.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:12 | 🐋 WHALE DETECTED! | Amount: 144.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:19 | 🐋 WHALE DETECTED! | Amount: 130.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:20 | 🐋 WHALE DETECTED! | Amount: 144.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:27 | 🐋 WHALE DETECTED! | Amount: 130.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:45 | 🐋 WHALE DETECTED! | Amount: 350.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:52 | 🐋 WHALE DETECTED! | Amount: 350.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:34:59 | 🐋 WHALE DETECTED! | Amount: 350.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:06 | 🐋 WHALE DETECTED! | Amount: 402.33 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:07 | 🐋 WHALE DETECTED! | Amount: 350.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:14 | 🐋 WHALE DETECTED! | Amount: 771.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:15 | 🐋 WHALE DETECTED! | Amount: 402.33 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:22 | 🐋 WHALE DETECTED! | Amount: 771.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:22 | 🐋 WHALE DETECTED! | Amount: 402.33 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:29 | 🐋 WHALE DETECTED! | Amount: 771.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:30 | 🐋 WHALE DETECTED! | Amount: 402.33 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:36 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:43 | 🐋 WHALE DETECTED! | Amount: 297.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:44 | 🐋 WHALE DETECTED! | Amount: 275.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:45 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:52 | 🐋 WHALE DETECTED! | Amount: 297.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:52 | 🐋 WHALE DETECTED! | Amount: 275.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:35:53 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:01 | 🐋 WHALE DETECTED! | Amount: 297.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:07 | 🐋 WHALE DETECTED! | Amount: 297.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:33 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.49 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT DETECTED!
+2026-03-27 20:36:40 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.49 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT DETECTED!
+2026-03-27 20:36:47 | 🐋 WHALE DETECTED! | Amount: 112.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:48 | 🐋 WHALE DETECTED! | Amount: 150.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:49 | 🐋 WHALE DETECTED! | Amount: 225.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:49 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.49 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT DETECTED!
+2026-03-27 20:36:56 | 🐋 WHALE DETECTED! | Amount: 112.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:57 | 🐋 WHALE DETECTED! | Amount: 150.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:58 | 🐋 WHALE DETECTED! | Amount: 225.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:36:58 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.49 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT DETECTED!
+2026-03-27 20:37:05 | 🐋 WHALE DETECTED! | Amount: 112.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:05 | 🐋 WHALE DETECTED! | Amount: 150.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:06 | 🐋 WHALE DETECTED! | Amount: 225.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:07 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.49 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT DETECTED!
+2026-03-27 20:37:14 | 🐋 WHALE DETECTED! | Amount: 219.07 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:15 | 🐋 WHALE DETECTED! | Amount: 112.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:16 | 🐋 WHALE DETECTED! | Amount: 150.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:16 | 🐋 WHALE DETECTED! | Amount: 225.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:23 | 🐋 WHALE DETECTED! | Amount: 219.07 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:29 | 🐋 WHALE DETECTED! | Amount: 128.34 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:30 | 🐋 WHALE DETECTED! | Amount: 219.07 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:36 | 🐋 WHALE DETECTED! | Amount: 128.34 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:43 | 🐋 WHALE DETECTED! | Amount: 239.40 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:45 | 🐋 WHALE DETECTED! | Amount: 100.11 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:46 | 🐋 WHALE DETECTED! | Amount: 128.34 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:52 | 🐋 WHALE DETECTED! | Amount: 239.40 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:37:53 | 🐋 WHALE DETECTED! | Amount: 100.11 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:38:00 | 🐋 WHALE DETECTED! | Amount: 239.40 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:38:01 | 🐋 WHALE DETECTED! | Amount: 100.11 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:45:54 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4980.74 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-27 20:46:59 | 🐋 WHALE DETECTED! | Amount: 100.10 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:50:03 | 🐋 WHALE DETECTED! | Amount: 100.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:53:09 | 🐋 WHALE DETECTED! | Amount: 100.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:53:10 | 🐋 WHALE DETECTED! | Amount: 619.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:55:16 | 🐋 WHALE DETECTED! | Amount: 614.40 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:56:19 | 🐋 WHALE DETECTED! | Amount: 100.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 20:57:24 | 🐋 WHALE DETECTED! | Amount: 200.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:02:40 | 🐋 WHALE DETECTED! | Amount: 122.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:03:47 | 🐋 WHALE DETECTED! | Amount: 102.88 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:03:52 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1066.49 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-27 21:04:57 | 🐋 WHALE DETECTED! | Amount: 288.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:10:26 | 🐋 WHALE DETECTED! | Amount: 106.06 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:10:27 | 🐋 WHALE DETECTED! | Amount: 338.93 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:10:28 | 🐋 WHALE DETECTED! | Amount: 185.88 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:13:42 | 🐋 WHALE DETECTED! | Amount: 210.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:13:43 | 🐋 WHALE DETECTED! | Amount: 240.72 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:17:48 | 🐋 WHALE DETECTED! | Amount: 265.85 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:18:51 | 🐋 WHALE DETECTED! | Amount: 200.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:19:54 | 🐋 WHALE DETECTED! | Amount: 154.14 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:23:59 | 🐋 WHALE DETECTED! | Amount: 112.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:33:09 | 🐋 WHALE DETECTED! | Amount: 194.22 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:34:11 | 🐋 WHALE DETECTED! | Amount: 792.26 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:45:20 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4066.93 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-27 21:46:22 | 🐋 WHALE DETECTED! | Amount: 473.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:46:23 | 🐋 WHALE DETECTED! | Amount: 103.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 21:49:26 | 🐋 WHALE DETECTED! | Amount: 221.67 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:01:46 | 🐋 WHALE DETECTED! | Amount: 212.01 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:01:47 | 🐋 WHALE DETECTED! | Amount: 216.06 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:01:48 | 🐋 WHALE DETECTED! | Amount: 260.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:04:51 | 🐋 WHALE DETECTED! | Amount: 102.25 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:04:52 | 🐋 WHALE DETECTED! | Amount: 165.13 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:06:55 | 🐋 WHALE DETECTED! | Amount: 165.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:17:06 | 🐋 WHALE DETECTED! | Amount: 110.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:31:24 | 🐋 WHALE DETECTED! | Amount: 165.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:35:30 | 🐋 WHALE DETECTED! | Amount: 227.64 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:36:31 | 🐋 WHALE DETECTED! | Amount: 149.99 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:36:32 | 🐋 WHALE DETECTED! | Amount: 102.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:36:32 | 🐋 WHALE DETECTED! | Amount: 919.10 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:38:35 | 🐋 WHALE DETECTED! | Amount: 142.79 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:38:35 | 🐋 WHALE DETECTED! | Amount: 143.54 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:39:37 | 🐋 WHALE DETECTED! | Amount: 216.03 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:41:42 | 🐋 WHALE DETECTED! | Amount: 113.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:42:45 | 🐋 WHALE DETECTED! | Amount: 141.61 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:43:48 | 🐋 WHALE DETECTED! | Amount: 200.78 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:43:48 | 🐋 WHALE DETECTED! | Amount: 202.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:44:51 | 🐋 WHALE DETECTED! | Amount: 165.15 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:45:53 | 🐋 WHALE DETECTED! | Amount: 150.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:56:04 | 🐋 WHALE DETECTED! | Amount: 473.88 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 22:58:07 | 🐋 WHALE DETECTED! | Amount: 165.02 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:12:31 | 🐋 WHALE DETECTED! | Amount: 332.05 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:13:33 | 🐋 WHALE DETECTED! | Amount: 110.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:16:39 | 🐋 WHALE DETECTED! | Amount: 301.52 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:19:53 | 🐋 WHALE DETECTED! | Amount: 158.63 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:22:59 | 🐋 WHALE DETECTED! | Amount: 369.68 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:22:59 | 🐋 WHALE DETECTED! | Amount: 330.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:24:01 | 🐋 WHALE DETECTED! | Amount: 165.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:25:03 | 🐋 WHALE DETECTED! | Amount: 102.03 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:31:13 | 🐋 WHALE DETECTED! | Amount: 210.82 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:34:18 | 🐋 WHALE DETECTED! | Amount: 700.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:34:19 | 🐋 WHALE DETECTED! | Amount: 153.94 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:36:22 | 🐋 WHALE DETECTED! | Amount: 165.14 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:44:47 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4500.19 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-27 23:51:02 | 🐋 WHALE DETECTED! | Amount: 216.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:54:08 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1001.08 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-27 23:56:12 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1087.83 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-27 23:56:12 | 🐋 WHALE DETECTED! | Amount: 165.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:58:16 | 🐋 WHALE DETECTED! | Amount: 165.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-27 23:59:19 | 🐋 WHALE DETECTED! | Amount: 165.81 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:01:24 | 🐋 WHALE DETECTED! | Amount: 165.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:02:28 | 🐋 WHALE DETECTED! | Amount: 277.45 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:02:29 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1400.24 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 00:09:40 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:10:42 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 2000.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 00:13:47 | 🐋 WHALE DETECTED! | Amount: 235.36 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:15:50 | 🐋 WHALE DETECTED! | Amount: 300.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:16:53 | 🐋 WHALE DETECTED! | Amount: 350.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:16:54 | 🐋 WHALE DETECTED! | Amount: 287.83 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:25:06 | 🐋 WHALE DETECTED! | Amount: 153.92 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:25:07 | 🐋 WHALE DETECTED! | Amount: 244.91 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:28:12 | 🐋 WHALE DETECTED! | Amount: 164.94 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:34:20 | 🐋 WHALE DETECTED! | Amount: 745.97 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:35:22 | 🐋 WHALE DETECTED! | Amount: 117.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:38:26 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1844.23 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 00:40:31 | 🐋 WHALE DETECTED! | Amount: 123.54 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:42:36 | 🐋 WHALE DETECTED! | Amount: 233.99 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:42:36 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1764.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 00:43:38 | 🐋 WHALE DETECTED! | Amount: 151.18 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:45:43 | 🐋 WHALE DETECTED! | Amount: 189.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:50:57 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 6076.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 00:57:05 | 🐋 WHALE DETECTED! | Amount: 369.40 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 00:59:08 | 🐋 WHALE DETECTED! | Amount: 500.72 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:02:17 | 🐋 WHALE DETECTED! | Amount: 507.62 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:06:22 | 🐋 WHALE DETECTED! | Amount: 107.38 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:07:24 | 🐋 WHALE DETECTED! | Amount: 101.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:09:28 | 🐋 WHALE DETECTED! | Amount: 144.16 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:15:36 | 🐋 WHALE DETECTED! | Amount: 303.24 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:16:38 | 🐋 WHALE DETECTED! | Amount: 128.23 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:17:40 | 🐋 WHALE DETECTED! | Amount: 201.85 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:17:41 | 🐋 WHALE DETECTED! | Amount: 201.85 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:25:52 | 🐋 WHALE DETECTED! | Amount: 146.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:25:52 | 🐋 WHALE DETECTED! | Amount: 250.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:26:55 | 🐋 WHALE DETECTED! | Amount: 236.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:26:57 | 🐋 WHALE DETECTED! | Amount: 287.88 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:31:16 | 🐋 WHALE DETECTED! | Amount: 154.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:33:25 | 🐋 WHALE DETECTED! | Amount: 165.14 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:34:26 | 🐋 WHALE DETECTED! | Amount: 300.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:37:30 | 🐋 WHALE DETECTED! | Amount: 101.75 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:37:33 | 🐋 WHALE DETECTED! | Amount: 473.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:40:37 | 🐋 WHALE DETECTED! | Amount: 189.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:43:40 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1310.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 01:47:44 | 🐋 WHALE DETECTED! | Amount: 195.13 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:47:45 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4066.94 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 01:49:47 | 🐋 WHALE DETECTED! | Amount: 110.56 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:50:49 | 🐋 WHALE DETECTED! | Amount: 153.69 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:51:52 | 🐋 WHALE DETECTED! | Amount: 473.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:54:56 | 🐋 WHALE DETECTED! | Amount: 165.81 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 01:58:00 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1450.31 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 02:03:06 | 🐋 WHALE DETECTED! | Amount: 129.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:16:27 | 🐋 WHALE DETECTED! | Amount: 153.69 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:20:32 | 🐋 WHALE DETECTED! | Amount: 186.58 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:23:35 | 🐋 WHALE DETECTED! | Amount: 101.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:25:38 | 🐋 WHALE DETECTED! | Amount: 300.09 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:27:40 | 🐋 WHALE DETECTED! | Amount: 122.39 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:41:53 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1374.58 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 02:43:55 | 🐋 WHALE DETECTED! | Amount: 164.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:43:56 | 🐋 WHALE DETECTED! | Amount: 101.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:43:56 | 🐋 WHALE DETECTED! | Amount: 571.53 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:44:58 | 🐋 WHALE DETECTED! | Amount: 153.67 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 02:50:08 | 🐋 WHALE DETECTED! | Amount: 215.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:09:25 | 🐋 WHALE DETECTED! | Amount: 219.27 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:09:25 | 🐋 WHALE DETECTED! | Amount: 144.47 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:09:26 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 5590.40 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 03:14:30 | 🐋 WHALE DETECTED! | Amount: 210.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:16:32 | 🐋 WHALE DETECTED! | Amount: 945.73 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:17:34 | 🐋 WHALE DETECTED! | Amount: 882.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:19:36 | 🐋 WHALE DETECTED! | Amount: 189.27 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:19:36 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1173.88 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 03:23:40 | 🐋 WHALE DETECTED! | Amount: 215.77 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:24:41 | 🐋 WHALE DETECTED! | Amount: 473.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:25:43 | 🐋 WHALE DETECTED! | Amount: 153.64 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:29:46 | 🐋 WHALE DETECTED! | Amount: 153.64 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:29:47 | 🐋 WHALE DETECTED! | Amount: 153.64 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:31:49 | 🐋 WHALE DETECTED! | Amount: 164.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:34:52 | 🐋 WHALE DETECTED! | Amount: 112.62 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:36:54 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1822.19 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 03:39:58 | 🐋 WHALE DETECTED! | Amount: 260.94 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:39:59 | 🐋 WHALE DETECTED! | Amount: 165.81 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:43:02 | 🐋 WHALE DETECTED! | Amount: 154.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:46:05 | 🐋 WHALE DETECTED! | Amount: 275.24 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:47:06 | 🐋 WHALE DETECTED! | Amount: 244.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:51:10 | 🐋 WHALE DETECTED! | Amount: 165.12 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:56:14 | 🐋 WHALE DETECTED! | Amount: 207.30 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:58:16 | 🐋 WHALE DETECTED! | Amount: 904.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 03:59:17 | 🐋 WHALE DETECTED! | Amount: 250.07 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:05:23 | 🐋 WHALE DETECTED! | Amount: 100.09 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:14:30 | 🐋 WHALE DETECTED! | Amount: 215.70 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:16:32 | 🐋 WHALE DETECTED! | Amount: 753.67 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:26:39 | 🐋 WHALE DETECTED! | Amount: 100.54 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:26:40 | 🐋 WHALE DETECTED! | Amount: 211.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:28:42 | 🐋 WHALE DETECTED! | Amount: 475.55 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:40:51 | 🐋 WHALE DETECTED! | Amount: 300.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:45:55 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1067.34 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 04:53:01 | 🐋 WHALE DETECTED! | Amount: 164.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:53:01 | 🐋 WHALE DETECTED! | Amount: 100.39 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:54:03 | 🐋 WHALE DETECTED! | Amount: 185.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:55:04 | 🐋 WHALE DETECTED! | Amount: 164.72 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:59:07 | 🐋 WHALE DETECTED! | Amount: 221.53 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 04:59:08 | 🐋 WHALE DETECTED! | Amount: 684.78 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:01:10 | 🐋 WHALE DETECTED! | Amount: 300.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:03:12 | 🐋 WHALE DETECTED! | Amount: 153.63 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:11:18 | 🐋 WHALE DETECTED! | Amount: 367.21 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:24:28 | 🐋 WHALE DETECTED! | Amount: 113.46 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:29:32 | 🐋 WHALE DETECTED! | Amount: 500.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:31:35 | 🐋 WHALE DETECTED! | Amount: 673.48 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:31:35 | 🐋 WHALE DETECTED! | Amount: 250.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:33:37 | 🐋 WHALE DETECTED! | Amount: 341.01 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:36:40 | 🐋 WHALE DETECTED! | Amount: 185.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:36:40 | 🐋 WHALE DETECTED! | Amount: 100.24 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:42:45 | 🐋 WHALE DETECTED! | Amount: 215.60 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:44:47 | 🐋 WHALE DETECTED! | Amount: 602.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:52:54 | 🐋 WHALE DETECTED! | Amount: 473.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 05:58:59 | 🐋 WHALE DETECTED! | Amount: 164.72 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 06:01:01 | 🐋 WHALE DETECTED! | Amount: 109.51 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 06:10:08 | 🐋 WHALE DETECTED! | Amount: 201.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 06:11:09 | 🐋 WHALE DETECTED! | Amount: 142.82 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 06:12:11 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 20212.21 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 06:17:15 | 🐋 WHALE DETECTED! | Amount: 100.20 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 06:29:24 | 🐋 WHALE DETECTED! | Amount: 473.87 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 06:45:36 | 🐋 WHALE DETECTED! | Amount: 411.25 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 07:01:49 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1545.59 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 07:19:02 | 🐋 WHALE DETECTED! | Amount: 142.71 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 07:19:02 | 🐋 WHALE DETECTED! | Amount: 215.59 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 07:19:03 | 🐋 WHALE DETECTED! | Amount: 473.83 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 07:32:14 | 🐋 WHALE DETECTED! | Amount: 215.48 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 07:56:31 | 🐋 WHALE DETECTED! | Amount: 344.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:03:36 | 🐋 WHALE DETECTED! | Amount: 200.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:18:49 | 🐋 WHALE DETECTED! | Amount: 473.81 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:19:50 | 🐋 WHALE DETECTED! | Amount: 199.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:19:50 | 🐋 WHALE DETECTED! | Amount: 228.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:19:51 | 🐋 WHALE DETECTED! | Amount: 257.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:20:52 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4066.94 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 08:36:03 | 🐋 WHALE DETECTED! | Amount: 153.62 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:37:04 | 🐋 WHALE DETECTED! | Amount: 215.45 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 08:38:06 | 🐋 WHALE DETECTED! | Amount: 112.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 09:16:33 | 🐋 WHALE DETECTED! | Amount: 215.39 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 09:38:53 | 🐋 WHALE DETECTED! | Amount: 215.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 09:42:57 | 🐋 WHALE DETECTED! | Amount: 488.48 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 09:46:00 | 🐋 WHALE DETECTED! | Amount: 165.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 09:49:02 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1999.99 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 09:53:06 | 🐋 WHALE DETECTED! | Amount: 473.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 10:21:30 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 2000.07 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 10:25:34 | 🐋 WHALE DETECTED! | Amount: 142.62 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 10:28:37 | 🐋 WHALE DETECTED! | Amount: 153.86 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 10:36:50 | 🐋 WHALE DETECTED! | Amount: 473.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 10:51:04 | 🐋 WHALE DETECTED! | Amount: 473.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 11:15:24 | 🐋 WHALE DETECTED! | Amount: 259.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 11:42:46 | 🐋 WHALE DETECTED! | Amount: 215.18 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:20:31 | 🐋 WHALE DETECTED! | Amount: 127.63 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:31:42 | 🐋 WHALE DETECTED! | Amount: 473.78 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:36:48 | 🐋 WHALE DETECTED! | Amount: 164.70 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:37:50 | 🐋 WHALE DETECTED! | Amount: 153.54 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:42:57 | 🐋 WHALE DETECTED! | Amount: 473.78 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:46:00 | 🐋 WHALE DETECTED! | Amount: 142.57 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:49:04 | 🐋 WHALE DETECTED! | Amount: 153.85 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 12:50:06 | 🐋 WHALE DETECTED! | Amount: 299.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:21:39 | 🐋 WHALE DETECTED! | Amount: 157.82 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:35:56 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1166.25 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 13:48:09 | 🐋 WHALE DETECTED! | Amount: 109.32 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:50:11 | 🐋 WHALE DETECTED! | Amount: 215.07 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:54:16 | 🐋 WHALE DETECTED! | Amount: 165.12 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:54:16 | 🐋 WHALE DETECTED! | Amount: 153.53 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:55:18 | 🐋 WHALE DETECTED! | Amount: 113.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:57:22 | 🐋 WHALE DETECTED! | Amount: 189.77 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 13:59:25 | 🐋 WHALE DETECTED! | Amount: 153.53 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:01:28 | 🐋 WHALE DETECTED! | Amount: 157.43 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:02:30 | 🐋 WHALE DETECTED! | Amount: 982.06 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:03:32 | 🐋 WHALE DETECTED! | Amount: 164.69 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:47:37 | 🐋 WHALE DETECTED! | Amount: 164.66 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:52:43 | 🐋 WHALE DETECTED! | Amount: 153.50 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:54:47 | 🐋 WHALE DETECTED! | Amount: 164.66 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:55:49 | 🐋 WHALE DETECTED! | Amount: 215.05 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 14:56:51 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1300.02 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 18:50:08 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 18:50:08 | 🐋 WHALE DETECTED! | Amount: 124.44 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 19:15:27 | 🐋 WHALE DETECTED! | Amount: 473.78 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 19:26:36 | 🐋 WHALE DETECTED! | Amount: 153.15 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 19:35:44 | 🐋 WHALE DETECTED! | Amount: 473.77 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 19:36:46 | 🐋 WHALE DETECTED! | Amount: 140.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 19:39:49 | 🐋 WHALE DETECTED! | Amount: 152.58 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 20:13:19 | 🐋 WHALE DETECTED! | Amount: 300.34 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 20:13:20 | 🐋 WHALE DETECTED! | Amount: 153.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 20:20:27 | 🐋 WHALE DETECTED! | Amount: 140.21 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 20:35:58 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1229.21 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 20:38:04 | 🐋 WHALE DETECTED! | Amount: 236.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 20:39:06 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1293.26 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 20:57:30 | 🐋 WHALE DETECTED! | Amount: 473.77 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:01:36 | 🐋 WHALE DETECTED! | Amount: 153.17 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:07:45 | 🐋 WHALE DETECTED! | Amount: 473.76 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:28:22 | 🐋 WHALE DETECTED! | Amount: 473.74 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:29:24 | 🐋 WHALE DETECTED! | Amount: 266.48 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:45:47 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1293.74 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-28 21:46:50 | 🐋 WHALE DETECTED! | Amount: 153.14 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:49:54 | 🐋 WHALE DETECTED! | Amount: 214.89 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:50:57 | 🐋 WHALE DETECTED! | Amount: 153.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 21:58:06 | 🐋 WHALE DETECTED! | Amount: 164.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:04:19 | 🐋 WHALE DETECTED! | Amount: 207.01 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:04:20 | 🐋 WHALE DETECTED! | Amount: 203.80 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:04:21 | 🐋 WHALE DETECTED! | Amount: 212.23 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:10:32 | 🐋 WHALE DETECTED! | Amount: 164.31 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:25:55 | 🐋 WHALE DETECTED! | Amount: 473.64 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:38:12 | 🐋 WHALE DETECTED! | Amount: 152.97 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 22:57:38 | 🐋 WHALE DETECTED! | Amount: 371.32 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:01:44 | 🐋 WHALE DETECTED! | Amount: 151.14 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:06:53 | 🐋 WHALE DETECTED! | Amount: 300.29 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:06:54 | 🐋 WHALE DETECTED! | Amount: 155.55 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:07:57 | 🐋 WHALE DETECTED! | Amount: 300.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:16:09 | 🐋 WHALE DETECTED! | Amount: 213.84 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:20:15 | 🐋 WHALE DETECTED! | Amount: 901.75 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-28 23:29:27 | 🐋 WHALE DETECTED! | Amount: 141.97 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-29 23:36:11 | 🐋 WHALE DETECTED! | Amount: 473.46 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-29 23:49:22 | 🐋 WHALE DETECTED! | Amount: 162.45 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-29 23:58:33 | 🐋 WHALE DETECTED! | Amount: 151.44 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:08:40 | 🐋 WHALE DETECTED! | Amount: 473.46 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:24:54 | 🐋 WHALE DETECTED! | Amount: 307.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:26:56 | 🐋 WHALE DETECTED! | Amount: 151.43 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:27:57 | 🐋 WHALE DETECTED! | Amount: 213.48 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:28:59 | 🐋 WHALE DETECTED! | Amount: 151.43 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:37:07 | 🐋 WHALE DETECTED! | Amount: 105.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:37:08 | 🐋 WHALE DETECTED! | Amount: 118.37 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:39:10 | 🐋 WHALE DETECTED! | Amount: 151.25 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:45:16 | 🐋 WHALE DETECTED! | Amount: 151.23 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 00:45:17 | 🐋 WHALE DETECTED! | Amount: 151.23 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 01:05:35 | 🐋 WHALE DETECTED! | Amount: 213.46 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 01:11:42 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4066.68 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-30 01:18:53 | 🐋 WHALE DETECTED! | Amount: 128.55 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 01:21:57 | 🐋 WHALE DETECTED! | Amount: 213.47 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 01:22:58 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 4066.68 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-30 01:22:59 | 🐋 WHALE DETECTED! | Amount: 151.23 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 01:46:23 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1309.91 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-30 02:04:40 | 🐋 WHALE DETECTED! | Amount: 250.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 02:06:42 | 🐋 WHALE DETECTED! | Amount: 213.36 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 02:06:43 | 🐋 WHALE DETECTED! | Amount: 350.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 02:06:43 | 🐋 WHALE DETECTED! | Amount: 473.45 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 02:07:44 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1483.13 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-30 02:18:54 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1501.34 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-30 02:23:58 | 🐋 WHALE DETECTED! | Amount: 306.56 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-30 02:28:01 | 🐋 WHALE DETECTED! | Amount: 127.45 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:05:44 | 🐋 WHALE DETECTED! | Amount: 163.70 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:06:46 | 🐋 WHALE DETECTED! | Amount: 331.19 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:08:48 | 🐋 WHALE DETECTED! | Amount: 110.15 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:15:56 | 🐋 WHALE DETECTED! | Amount: 285.28 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:33:12 | 🐋 WHALE DETECTED! | Amount: 848.09 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:33:13 | 🐋 WHALE DETECTED! | Amount: 200.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:35:16 | 🐋 WHALE DETECTED! | Amount: 176.91 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:37:19 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 1678.66 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-31 16:37:20 | 🐋 WHALE DETECTED! | Amount: 129.81 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:37:21 | 🐋 WHALE DETECTED! | Amount: 141.78 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:38:22 | 🐋 WHALE DETECTED! | Amount: 163.68 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:38:23 | 🐋 WHALE DETECTED! | Amount: 213.06 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:39:25 | 🐋 WHALE DETECTED! | Amount: 100.96 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:41:27 | 🐋 WHALE DETECTED! | Amount: 300.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:42:29 | 🐋 WHALE DETECTED! | Amount: 211.37 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 16:46:33 | 🐋 WHALE DETECTED! | Amount: 163.44 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:00:38 | 🐋 WHALE DETECTED! | Amount: 230.47 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:02:41 | 🐋 WHALE DETECTED! | Amount: 493.12 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:06:45 | 🐋 WHALE DETECTED! | Amount: 291.68 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:07:47 | 🐋 WHALE DETECTED! | Amount: 279.94 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:09:50 | 🚨🚨🚨 MEGA WHALE ALERT! 🚨🚨🚨 | Amount: 🌟 5000.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 🛑 MASSIVE LIQUIDITY MOVEMENT!
+2026-03-31 17:11:52 | 🐋 WHALE DETECTED! | Amount: 158.96 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:14:56 | 🐋 WHALE DETECTED! | Amount: 215.31 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:26:07 | 🐋 WHALE DETECTED! | Amount: 197.70 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:31:12 | 🐋 WHALE DETECTED! | Amount: 127.71 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-03-31 17:32:15 | 🐋 WHALE DETECTED! | Amount: 163.35 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:03:34 | 🐋 WHALE DETECTED! | Amount: 116.09 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:05:39 | 🐋 WHALE DETECTED! | Amount: 144.46 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:06:43 | 🐋 WHALE DETECTED! | Amount: 192.45 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:07:48 | 🐋 WHALE DETECTED! | Amount: 146.92 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:07:49 | 🐋 WHALE DETECTED! | Amount: 287.04 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:10:54 | 🐋 WHALE DETECTED! | Amount: 250.00 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
+2026-12-04 21:17:01 | 🐋 WHALE DETECTED! | Amount: 823.41 BTC | Destination: Unknown Wallet | Market Pressure: NEUTRAL | 
